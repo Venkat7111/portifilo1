@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Merugu Venkatasai Portfolio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Comic Sans MS", cursive;
+      background: #f9f9f9;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      width: 90%;
+      max-width: 1200px;
+      background: #fff;
+      padding: 40px;
+      border-radius: 15px;
+      box-shadow: 0 5px 25px rgba(0,0,0,0.1);
+    }
+
+    /* Left Section */
+    .left {
+      width: 45%;
+    }
+
+    .left h1 {
+      font-size: 2.5em;
+      margin-bottom: 20px;
+    }
+
+    .left p {
+      font-size: 1em;
+      margin-bottom: 25px;
+      color: #333;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 20px;
+    }
+
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      background: #ddd;
+      padding: 12px 35px;
+      font-size: 1.1em;
+      border-radius: 8px;
+      transition: all 0.3s ease;
+      color: black;
+    }
+
+    .btn:hover {
+      background: #bbb;
+      transform: scale(1.05);
+    }
+
+    /* Right Section */
+    .right {
+      width: 45%;
+      text-align: center;
+    }
+
+    .right h2 {
+      font-size: 2em;
+      margin-bottom: 25px;
+    }
+
+    /* Slideshow */
+    .slideshow {
+      background: #f1f1f1;
+      padding: 25px;
+      border-radius: 12px;
+      position: relative;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+
+    .slide {
+      display: none;
+      animation: fade 1s ease-in-out;
+    }
+
+    .slide img {
+      width: 220px;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    .quote {
+      margin-top: 20px;
+      font-size: 1.1em;
+      font-style: italic;
+      color: #444;
+    }
+
+    @keyframes fade {
+      from { opacity: 0.4; }
+      to { opacity: 1; }
+    }
+
+  
+    @media (max-width: 900px) {
+      .container {
+        flex-direction: column;
+        text-align: center;
+        padding: 30px;
+      }
+      .left, .right {
+        width: 100%;
+      }
+      .buttons {
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <!-- Left Section -->
+    <div class="left">
+      <h1>Merugu Venkatasai Portfolio</h1>
+      <p>welcome my portfolio website select type of the mode made to see my portfolio</p>
+      <div class="buttons">
+        <a class="btn" href="Personal-Portfolio-master/index.html">UI</a>
+        <a class="btn" href="compiler_theme/index.html">Compiler</a>
+      </div>
+    </div>
+
+    <!-- Right Section -->
+    <div class="right">
+      <h2>experience through my lens</h2>
+      <div class="slideshow">
+        <!-- Slide 1 -->
+        <div class="slide">
+          <img src="images\one.png" alt="Photo 1">
+          <p class="quote">"Design is intelligence made visible, creativity woven into every detail."</p>
+        </div>
+        <!-- Slide 2 -->
+        <div class="slide">
+          <img src="images\venkat2.png" alt="Photo 2">
+          <p class="quote">"Every project is a canvas, every idea a brushstroke."</p>
+        </div>
+        <!-- Slide 3 -->
+        <div class="slide">
+          <img src="images\venkat3.png" alt="Photo 3">
+          <p class="quote">"Innovation starts with imagination and a spark of design."</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    let index = 0;
+    showSlides();
+
+    function showSlides() {
+      let slides = document.querySelectorAll(".slide");
+      slides.forEach(slide => slide.style.display = "none");
+      index++;
+      if (index > slides.length) index = 1;
+      slides[index - 1].style.display = "block";
+      setTimeout(showSlides, 5000); 
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Merugu Venkatasai - Portfolio Terminal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Left Section - Personal Branding -->
+        <div class="left-section">
+            <div class="personal-info">
+                <h1 class="name">Venkatasai</h1>
+                <p class="title">AI Engineer</p>
+            </div>
+            
+            <div class="id-card-container">
+                <div class="lanyard">
+                    <!-- <div class="lanyard-text">Venkatasai</div> -->
+                </div>
+                <div class="id-card">
+                    <div class="card-photo">
+                        <img src="./aa.png" alt="Venkatasai" class="profile-photo">
+                    </div>
+                </div>
+                <!-- <div class="interactive-label">Interactive Portfolio</div> -->
+            </div>
+            
+            <!-- <div class="left-prompt">venkatasai@portfolio:~$</div> -->
+        </div>
+
+        <!-- Right Section - Terminal Interface -->
+        <div class="right-section">
+            <!-- Navigation Menu -->
+            <nav class="terminal-nav">
+                <a href="#" data-command="help">help</a> |
+                <a href="#" data-command="about">about</a> |
+                <a href="#" data-command="projects">projects</a> |
+                <a href="#" data-command="skills">skills</a> |
+                <a href="#" data-command="experience">experience</a> |
+                <a href="#" data-command="contact">contact</a> |
+                <a href="#" data-command="education">education</a> |
+                <a href="#" data-command="certifications">certifications</a> |
+                <a href="#" data-command="blogs">Blogs</a> |
+                <a href="#" data-command="sudo">sudo</a> |
+                <a href="#" data-command="clear">clear</a>
+            </nav>
+            
+            <!-- Terminal Output Area -->
+            <div class="terminal-output" id="terminalOutput" contenteditable="true" tabindex="0">
+                <!-- Output will be displayed here -->
+            </div>
+            <!-- Fullscreen Photo Overlay -->
+            <div class="photo-overlay" id="photoOverlay">
+                <img id="overlayPhoto" alt="Profile Photo" />
+                <div class="toolbar">
+                    <button id="overlayUpdateBtn">Update Photo</button>
+                    <button id="overlayCloseBtn">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        <div class="footer-prompt">venkatasai@portfolio:~$</div>
+        <div class="footer-time" id="footerTime"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
